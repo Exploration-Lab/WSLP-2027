@@ -60,16 +60,15 @@ const site_config: SiteConfig = {
     website_url: "https://exploration-lab.github.io/WSLP-2027",
     banner_path: "/WSLP-2027/logo1.png",
     x_handle: "@WSLP",
-    keywords: "WSLP, NLP, Workshop, Sign Language Translation, Sign Language Recognition, Low-Resource Languages, Shared Task, Sign Language Processing, Multimodal Machine Learning, Indian Sign Language",
+    keywords: "WSLP, ACL 2027, NLP, Workshop, Sign Language Translation, Sign Language Recognition, Low-Resource Languages, Shared Task, Sign Language Processing, Multimodal Machine Learning, Indian Sign Language",
     authors: "WSLP 2027 Organizers",
     logo_path: "/WSLP-2027/logo1.png",
     name: "WSLP 2027",
     description: "3rd Workshop on Sign Language Processing (WSLP-2027)",
-    // TODO: fill in once the host conference is confirmed.
-    main_conf: "TBA",
-    main_conf_link: "#",
-    location: "TBA",
-    date: "TBA",
+    main_conf: "ACL 2027",
+    main_conf_link: "https://2027.aclweb.org/",
+    location: "Kyoto, Japan",
+    date: "August 17–22, 2027",
     nav_title: "WSLP-2027",
     nav_items: [
         { name: "Call for Papers", href: "/WSLP-2027/call" },
@@ -119,7 +118,7 @@ const site_config: SiteConfig = {
     faq_items: [
         {
             question: "Are dual submissions allowed?",
-            answer: "Yes, dual submissions are allowed if the other venue also allows dual submissions. If your submission is accepted to the archival track of WSLP, you will have to withdraw your submission to the other venue. Dual submissions to WSLP and its host conference (including ARR) are not allowed.",
+            answer: "Yes, dual submissions are allowed if the other venue also allows dual submissions. If your submission is accepted to the archival track of WSLP, you will have to withdraw your submission to the other venue. Dual submissions to WSLP and ACL 2027 (including ARR) are not allowed.",
         },
     ],
 };
