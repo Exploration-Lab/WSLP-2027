@@ -33,4 +33,4 @@ The site is served under `/WSLP-2027` (`base` in `astro.config.mjs`). Asset path
 
 ## Content status
 
-Host conference, location, dates, CFP/OpenReview link, shared tasks, speakers and program are still TBA placeholders. The Hero shows a fallback line while `main_conf` is `"TBA"`. Organizers are Ashutosh Modi, Sanjeet Singh, and Abhinav Joshi.
+Workshop date, CFP/OpenReview link, shared tasks, speakers and program are still TBA placeholders. Organizers are Ashutosh Modi, Sanjeet Singh, and Abhinav Joshi.
